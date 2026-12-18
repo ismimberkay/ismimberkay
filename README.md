@@ -12,6 +12,7 @@ I build focused desktop tools, browser extensions, and client-side web apps—pr
 | **[BoxdLens](https://github.com/ismimberkay/boxdlens)** | Client-side Letterboxd diary analytics with a world cinema map, viewing stats, bilingual TR/EN support, and shareable PNG recap cards. | TypeScript | [Live App](https://ismimberkay.github.io/boxdlens/) · [Source](https://github.com/ismimberkay/boxdlens) |
 | **[Space Dashboard](https://github.com/ismimberkay/space-dashboard)** | Space observation dashboard tracking upcoming launches, ISS passes, planet visibility, and local cloud cover. | TypeScript · React · Vite | [Live App](https://ismimberkay.github.io/space-dashboard/) · [Source](https://github.com/ismimberkay/space-dashboard) |
 | **[Latch](https://github.com/ismimberkay/latch)** | Local-only 64-bit Windows reminder and to-do desktop utility with zero idle WebView2 RAM, global `Alt+Space` quick-add, bilingual EN/TR shorthand parsing, and non-intrusive tray alerts. | Tauri v2 · Rust · React · TypeScript | [Download v1.0.0](https://github.com/ismimberkay/latch/releases/latest) · [Source](https://github.com/ismimberkay/latch) |
+| **[Beyyine](https://github.com/ismimberkay/beyyine)** | Offline-capable, Quran-only research PWA comparing 7 Turkish translations with concept and Arabic root search, passage context, personal library, and optional BYOK AI synthesis. | TypeScript · React · Vite · IndexedDB | [Live App](https://ismimberkay.github.io/beyyine/) · [Source](https://github.com/ismimberkay/beyyine) |
 
 ---
 
