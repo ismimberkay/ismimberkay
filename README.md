@@ -2,6 +2,11 @@
 
 I build focused desktop tools, browser extensions, and client-side web apps—primarily around translation workflows, data visualization, and clean everyday utilities.
 
+<p align="center">
+  <a href="https://berkaymanci.cloud/"><img src="https://img.shields.io/badge/WEB-berkaymanci.cloud-0F172A?style=for-the-badge&labelColor=1E293B" alt="berkaymanci.cloud" /></a>
+  <a href="mailto:contact@berkaymanci.cloud"><img src="https://img.shields.io/badge/MAIL-contact%40berkaymanci.cloud-2563EB?style=for-the-badge&labelColor=1E293B" alt="contact@berkaymanci.cloud" /></a>
+</p>
+
 ---
 
 ### Selected Projects
@@ -19,7 +24,3 @@ I build focused desktop tools, browser extensions, and client-side web apps—pr
 ---
 
 *All projects above are open source under the MIT License.*
-
----
-
-[berkaymanci.cloud](https://berkaymanci.cloud/)
