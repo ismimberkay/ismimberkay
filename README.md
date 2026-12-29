@@ -1,25 +1,94 @@
-### Hi, I'm Berkay
+<div align="center">
 
-I build focused desktop tools, browser extensions, and client-side web apps—primarily around translation workflows, data visualization, and clean everyday utilities.
+# Hi, I'm Berkay
 
-<p align="center">
+Focused, **local-first** desktop tools, plugins, and utilities—built around translation workflows, system reliability, and clean everyday software.
+
+<p>
   <a href="https://berkaymanci.cloud/"><img src="https://img.shields.io/badge/WEB-berkaymanci.cloud-0F172A?style=for-the-badge&labelColor=1E293B" alt="berkaymanci.cloud" /></a>
   <a href="mailto:contact@berkaymanci.cloud"><img src="https://img.shields.io/badge/MAIL-contact%40berkaymanci.cloud-2563EB?style=for-the-badge&labelColor=1E293B" alt="contact@berkaymanci.cloud" /></a>
 </p>
 
----
+<p>
+  <img src="https://img.shields.io/badge/Rust-Tauri%20v2-EA580C?style=flat-square" alt="Rust & Tauri v2" />
+  <img src="https://img.shields.io/badge/TypeScript-React-2563EB?style=flat-square" alt="TypeScript & React" />
+  <img src="https://img.shields.io/badge/C%23-.NET%20%2F%20WPF-6D28D9?style=flat-square" alt="C# & .NET" />
+  <img src="https://img.shields.io/badge/Python-Whisper%20%2F%20CUDA-0D9488?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
+</p>
 
-### Selected Projects
-
-| Project | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Reclaim](https://github.com/ismimberkay/reclaim)** | Local-only Windows 10/11 desktop and CLI environment backup and restore utility with auto-discovery, chunked AES-256-GCM vault encryption, SHA-256 verification, and 6-phase rollback-capable restores. | Tauri v2 · Rust · React · TypeScript | [Download v1.0.0](https://github.com/ismimberkay/reclaim/releases/latest) · [Source](https://github.com/ismimberkay/reclaim) |
-| **[Kabin](https://github.com/ismimberkay/kabin)** | Desktop simultaneous interpreting studio pairing speech synthesis with synchronized microphone recording, dual-track WAV/MP3 mixing, and local session archiving for EN ↔ TR practice. | Tauri v2 · Rust · React · TypeScript | [Download v1.1.1](https://github.com/ismimberkay/kabin/releases/latest) · [Source](https://github.com/ismimberkay/kabin) |
-| **[Trados LLM Provider](https://github.com/ismimberkay/trados-ai-api-plugin)** | LLM translation provider plugin for RWS Trados Studio 2024+ supporting DeepSeek, OpenAI, Anthropic, and local endpoints, with style presets, glossary import, and Editor ribbon controls. | C# · .NET 4.8 · WPF | [Download v1.3.0](https://github.com/ismimberkay/trados-ai-api-plugin/releases/latest) · [Source](https://github.com/ismimberkay/trados-ai-api-plugin) |
-| **[Latch](https://github.com/ismimberkay/latch)** | Local-only 64-bit Windows reminder and to-do desktop utility with zero idle WebView2 RAM, global `Alt+Space` quick-add, bilingual EN/TR shorthand parsing, and non-intrusive tray alerts. | Tauri v2 · Rust · React · TypeScript | [Download v1.0.1](https://github.com/ismimberkay/latch/releases/latest) · [Source](https://github.com/ismimberkay/latch) |
-| **[Whisper Easy](https://github.com/ismimberkay/whisper-easy)** | Local-only Windows desktop tool that transcribes audio and video files directly via ffmpeg and faster-whisper into timestamped TXT and SRT transcripts, with NVIDIA CUDA acceleration and automatic CPU fallback. | Python · faster-whisper · CTranslate2 · ffmpeg · pywebview | [Download v1.0.0](https://github.com/ismimberkay/whisper-easy/releases/latest) · [Source](https://github.com/ismimberkay/whisper-easy) |
-| **[Session Guard](https://github.com/ismimberkay/session-guard)** | Local-only Windows desktop tool that periodically snapshots open windows and File Explorer folders and restores your multi-monitor workspace in one click after power outages or unexpected shutdowns. | C# · .NET 6 · WPF · Win32 / COM | [Download v1.0.0](https://github.com/ismimberkay/session-guard/releases/latest) · [Source](https://github.com/ismimberkay/session-guard) |
+</div>
 
 ---
 
-*All projects above are open source under the MIT License.*
+### Translation & Language Tools
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/foliokeep">FolioKeep</a> &nbsp;<a href="https://github.com/ismimberkay/foliokeep/releases/latest"><img src="https://img.shields.io/badge/v1.0.0-2563EB?style=flat-square" alt="v1.0.0" /></a></h4>
+      <p>Layout-preserving local-first translator for <code>.docx</code>, <code>.pptx</code>, <code>.epub</code>, and <code>.md</code> with inline tag protection, glossary DNT locks, and bilingual review workbench.</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/ismimberkay/foliokeep/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/foliokeep">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/kabin">Kabin</a> &nbsp;<a href="https://github.com/ismimberkay/kabin/releases/latest"><img src="https://img.shields.io/badge/v1.1.1-2563EB?style=flat-square" alt="v1.1.1" /></a></h4>
+      <p>Desktop simultaneous interpreting studio pairing speech synthesis with synchronized mic recording, dual-track WAV/MP3 mixing, and local EN ↔ TR session archiving.</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/ismimberkay/kabin/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/kabin">Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/trados-ai-api-plugin">Trados LLM Provider</a> &nbsp;<a href="https://github.com/ismimberkay/trados-ai-api-plugin/releases/latest"><img src="https://img.shields.io/badge/v1.3.0-2563EB?style=flat-square" alt="v1.3.0" /></a></h4>
+      <p>LLM translation provider plugin for RWS Trados Studio 2024+ supporting DeepSeek, OpenAI, Anthropic, and local endpoints with style presets and glossary import.</p>
+      <p><code>C#</code> <code>.NET 4.8</code> <code>WPF</code></p>
+      <p><a href="https://github.com/ismimberkay/trados-ai-api-plugin/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/trados-ai-api-plugin">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/whisper-easy">Whisper Easy</a> &nbsp;<a href="https://github.com/ismimberkay/whisper-easy/releases/latest"><img src="https://img.shields.io/badge/v1.0.0-2563EB?style=flat-square" alt="v1.0.0" /></a></h4>
+      <p>Local-only Windows desktop tool that transcribes audio and video via <code>ffmpeg</code> and <code>faster-whisper</code> into timestamped TXT/SRT with CUDA acceleration and CPU fallback.</p>
+      <p><code>Python</code> <code>faster-whisper</code> <code>CTranslate2</code> <code>pywebview</code></p>
+      <p><a href="https://github.com/ismimberkay/whisper-easy/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/whisper-easy">Source</a></p>
+    </td>
+  </tr>
+</table>
+
+### System & Desktop Utilities
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/sweep">Sweep</a> &nbsp;<a href="https://github.com/ismimberkay/sweep/releases/latest"><img src="https://img.shields.io/badge/v1.0.0-0D9488?style=flat-square" alt="v1.0.0" /></a></h4>
+      <p>Cross-platform system, developer, and AI cache cleaner pairing Dry-Run previews with Git dormancy guards, per-disk targeting, native OS Trash safety, and a <code>--json</code> CLI.</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/ismimberkay/sweep/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/sweep">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/reclaim">Reclaim</a> &nbsp;<a href="https://github.com/ismimberkay/reclaim/releases/latest"><img src="https://img.shields.io/badge/v1.0.0-0D9488?style=flat-square" alt="v1.0.0" /></a></h4>
+      <p>Local-only Windows 10/11 desktop and CLI environment backup &amp; restore utility with auto-discovery, chunked AES-256-GCM vaults, SHA-256 checks, and rollback restores.</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/ismimberkay/reclaim/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/reclaim">Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/latch">Latch</a> &nbsp;<a href="https://github.com/ismimberkay/latch/releases/latest"><img src="https://img.shields.io/badge/v1.0.1-0D9488?style=flat-square" alt="v1.0.1" /></a></h4>
+      <p>Local-only Windows reminder &amp; to-do utility with zero idle WebView2 RAM, global <code>Alt+Space</code> quick-add, bilingual EN/TR shorthand parsing, and non-intrusive tray alerts.</p>
+      <p><code>Tauri v2</code> <code>Rust</code> <code>React</code> <code>TypeScript</code></p>
+      <p><a href="https://github.com/ismimberkay/latch/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/latch">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/session-guard">Session Guard</a> &nbsp;<a href="https://github.com/ismimberkay/session-guard/releases/latest"><img src="https://img.shields.io/badge/v1.0.0-0D9488?style=flat-square" alt="v1.0.0" /></a></h4>
+      <p>Local-only Windows workspace snapshot tool that restores open windows and File Explorer folders across multiple monitors in one click after unexpected shutdowns.</p>
+      <p><code>C#</code> <code>.NET 6</code> <code>WPF</code> <code>Win32 / COM</code></p>
+      <p><a href="https://github.com/ismimberkay/session-guard/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/session-guard">Source</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<p align="center">
+  <sub>All projects above are local-first and open source under the <strong>MIT License</strong>.</sub>
+</p>
