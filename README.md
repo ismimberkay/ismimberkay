@@ -85,6 +85,15 @@ Focused, **local-first** desktop tools, plugins, and utilities—built around tr
       <p><a href="https://github.com/ismimberkay/session-guard/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/session-guard">Source</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/ismimberkay/sift">Sift</a> &nbsp;<a href="https://github.com/ismimberkay/sift/releases/latest"><img src="https://img.shields.io/badge/v0.2.0-0D9488?style=flat-square" alt="v0.2.0" /></a></h4>
+      <p>Local-first desktop photo culling tool with keyboard-driven triage, SHA-256 exact duplicate detection, 64-bit dHash burst clustering, and OS Recycle Bin safety.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>pywebview</code></p>
+      <p><a href="https://github.com/ismimberkay/sift/releases/latest">Download</a> · <a href="https://github.com/ismimberkay/sift">Source</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
